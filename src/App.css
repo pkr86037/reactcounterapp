@@ -1,0 +1,71 @@
+/* App.css */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background-image: url(https://images.unsplash.com/photo-1553152531-b98a2fc8d3bf?q=80&w=1331&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size:cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.section {
+  background: rgba(255, 255, 255, 0.116);
+  backdrop-filter: blur(3px);
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 350px;
+}
+
+.section h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+  letter-spacing: 2px;
+  font-family:cursive;
+  color:black;
+}
+
+.section p {
+  font-size: 40px;
+  font-weight: bold;
+  margin: 20px 0;
+  color:black;
+}
+
+.buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+button{
+    padding: 10px 20px;
+    background:rgba(10, 224, 149, 0.888);
+    color: #fff;
+    transition: all 0.3s ease;
+    border-radius: 15px;
+    border: none;
+}
+  
+.reset{
+    background-color: red;
+}
+
+
+button:hover {
+  background: #2575fc;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
